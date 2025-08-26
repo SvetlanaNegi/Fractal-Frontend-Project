@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Cogentiq Sales Assist</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="container">
+<aside class="sidebar">
+<div class="logo">LOGO</div>
+<nav>
+<ul>
+<li class="active" id="homeBtn">Home</li>
+<li id="learn-tab">Search 🔍</li>
+<li id="prioritize-tab">Prioritize</li>
+<li id="client-tab">Client Info</li>
+</ul>
+</nav>
+<div class="user">
+<div class="avatar">JD</div>
+<span>James Doe</span>
+</div>
+</aside>
+<!-- Learn Screen -->
+<section id="learn-screen" class="hidden">
+<h2 class="center">How may I Assist you Today ?</h2>
+<div class="search-bar">
+<input type="text" placeholder="Start your search..." />
+<button>🔍</button>
+</div>
+<div class="suggested-prompts">
+<h3>Suggested Prompts</h3>
+<div class="prompt-grid">
+<div class="prompt">Generate a customized quote for EV charging stations for LogiTrans GmbH.</div>
+<div class="prompt">Summarize how global crude oil trends are impacting Q3 sales margins.</div>
+<div class="prompt">Show the client profile and recent activity of [client].</div>
+<div class="prompt">List all Shell products currently out of stock and their expected restock timelines.</div>
+</div>
+</div>
+</section>
+<!-- Client Info Full Page -->
+<section id="client-profile" class="hidden">
+<div class="profile-header">
+<h2>Advisor Summary</h2>
+<p><strong>Alex Johnson</strong> - RSS Software Corporation | Athens, Ohio</p>
+<p>Email: <a href="mailto:lorenipsum@example.com">lorenipsum@example.com</a></p>
+<p>Phone: +1 456 873 8235</p>
+</div>
+<div class="profile-summary">
+<h3>Summary</h3>
+<ul>
+<li>Specializes in sales of Opportunity for US Large Cap</li>
+<li>Board Audits the top production categories in that segment</li>
+<li>Distribution rate: 15.18% at current NAV</li>
+</ul>
+</div>
+<div class="swot-analysis">
+<h3>SWOT - Strengths</h3>
+<ul>
+<li>Strong interest in category</li>
+<li>Successful in person, or via email</li>
+</ul>
+</div>
+<div class="focus-updates">
+<h3>Focus Updates</h3>
+<ul>
+<li>Sold 75% of Fund X</li>
+<li>Birthday: July 24, 1990</li>
+</ul>
+</div>
+<div class="profile-metrics">
+<div class="metric-box">
+<h4>Total Contract Value</h4>
+<p>$25,487</p>
+</div>
+<div class="metric-box">
+<h4>Monthly Sales</h4>
+<p>$25,487</p>
+</div>
+<div class="metric-box">
+<h4>Redemption FTD</h4>
+<p>$25,487 <span class="red">▼5.2%</span></p>
+</div>
+</div>
+</section>
+<!-- Dashboard Main -->
+<main class="main" id="dashboard">
+<header class="header">
+<h1>Hi James! Welcome to <span class="highlight">Cogentiq Sales Assist</span></h1>
+<div class="last-updated">Data Last updated | 10 July 2025</div>
+</header>
+<div class="top-cards">
+<div class="card learn">
+<h3>Opportunities</h3>
+<p>Explore Upcoming Opportunities, New clients and exapansion areas.</p>
+<div class="buttons">
+<button class="Explore-btn">Explore</button>
+</div>
+</div>
+<div class="card prioritize">
+<h3>Prioritize</h3>
+<p>Create and track Client outreach plans, schedule meetings, and manage deal timelines.</p>
+<div class="buttons">
+<button>List</button>
+<button>📅 Calendar</button>
+</div>
+</div>
+<div class="card prepare" id="client-info-tab">
+<h3>Client Info</h3>
+<p>Build and access client profiles including past interactions, deal stage, and purchase history.</p>
+<div class="arrow">→</div>
+</div>
+</div>
+<div class="lower-section">
+<div class="left">
+<div class="stats">
+<div class="stat">
+<h4>Monthly Sales</h4>
+<p>$25,487 <span class="green">5.2%</span></p>
+</div>
+<div class="stat">
+<h4>Total Contract Value</h4>
+<p>$25,487 <span class="green">5.2%</span></p>
+</div>
+</div>
+<!-- Inserted Quick Tools Panel just before Key Insights -->
+<div class="quick-tools-panel">
+<h4>🛠 Quick Tools Panel</h4>
+<div class="tools-grid">
+<div class="tool-card">
+<h5>📄 Quote Generator</h5>
+<p>Create fast, customizable quotes for clients based on selected solutions.</p>
+<button>Generate Quote</button>
+</div>
+<div class="tool-card">
+<h5>📃 Contract Builder</h5>
+<p>Auto-fill and generate contracts with dynamic terms and approvals.</p>
+<button>Build Contract</button>
+</div>
+<div class="tool-card">
+<h5>📥 Client Dashboard PDF Export</h5>
+<p>Download full client interaction reports and metrics in PDF format.</p>
+<button>Export PDF</button>
+</div>
+<div class="tool-card">
+<h5>📦 Order Tracking Portal Access</h5>
+<p>Track deliveries and fulfillment status directly from the portal.</p>
+<button>Access Portal</button>
+</div>
+</div>
+</div>
+<div class="insights">
+<h4>★ Key Insights</h4>
+<ul>
+<li>Lubricant segment contributed 28% of revenue in the past Quarter.</li>
+<li>Launch pilot program for renewable energy solutions.</li>
+<li>Establish partnership with EV charging networks</li>
+</ul>
+</div>
+<div class="line-chart">
+  <h4>📈 Projected vs Current Revenue (Last 6 Months)</h4>
+  <canvas id="revenueLineChart" width="400" height="200"></canvas>
+</div>
+
+<!-- <div class="solutions">
+<h4>🛠 B2B Solutions</h4>
+<ul>
+<li>Bulk fuel delivery with GPS-tracked logistics</li>
+<li>Custom lubricant formulation for heavy industry</li>
+<li>Deployment of EV charging stations for corporate fleets</li>
+</ul>
+</div> -->
+<div class="ProductAvailibility">
+<h4> ⛽ Product Availibility & Pricing</h4>
+<ul>
+<li>Shell Helix Ultra 5W-40 -✅ In Stock (Northern Hub) - Fuel supply contract.</li>
+<li>Diesel B7 - ⚠ Low Stock (Southern Region).</li>
+<li>EV Chargin Hardware - 🔴 Out of Stock (Expected: 3 Days).</li>
+</ul>
+<br>
+<p><strong> Regional Pricing Update</strong> </p>
+<p>📍 <strong>LogiTrans</strong> region (East Africa): Diesel +2.5% | Lubricant -1%</p>
+<p> 📉 Competitor alert: ExxonMobil offering 3% discount on fleet lubricants in the Mid-East corridor.</p>
+</div>
+</div>
+<div class="right">
+<div class="connects">
+<div class="header-row">
+<h4>📋 My connects</h4>
+<select>
+<option>Upcoming</option>
+<option>Last Contacted</option>
+<option>All</option>
+</select>
+</div>
+<ul>
+<li><strong>This week</strong></li>
+<li>12/02/25 12:00PM - Meeting with Edwards Brussels</li>
+<li>12/03/25 12:00PM - Meeting with Sony Hayes</li>
+<li><strong>Next week</strong></li>
+<li>12/03/25 12:00PM - Meeting with Edwards Brussels</li>
+</ul>
+</div>
+<div class="sales-chart">
+<h4>📊 Sales Breakdown by Domain</h4>
+<brk></brk>
+<div class="chart-legend-container">
+<canvas id="salesPieChart" width="200" height="200"></canvas>
+<ul class="custom-legend">
+<li><span class="legend-color" style="background:#ffcc00;"></span> Fuels</li>
+<li><span class="legend-color" style="background:#e60000;"></span> Lubricants</li>
+<li><span class="legend-color" style="background:#0099cc;"></span> EV Infrastructure</li>
+<li><span class="legend-color" style="background:#66cc66;"></span> Renewables</li>
+<li><span class="legend-color" style="background:#999999;"></span> Others</li>
+</ul>
+</div>
+</div>
+ 
+<div class="products">
+<h4>📦 Global Trends</h4>
+<p class="subtext">Data updated as of 08/07/2025</p>
+<div class="tags">
+<span>🛢 Crude oil spikes 3% — expected impact on Q3 margins</span>
+<span>🌱 Shell launches biofuel partnership with Indian Oil</span>
+<span>🚚 Govt mandates 10% ethanol mix for B2B logistics sector by FY26</span>
+</div>
+</div>
+<div class="contract">
+<h4> 🪢 Contracts & Deal Tracker</h4>
+<ul>
+<li><strong>BMW</strong> - Fuel supply contract <span style="color:rgb(235, 186, 12)">[Pending Approval]</span>.</li>
+<li><strong>LogiTrans GmbH</strong> - Lubricants proposal <span style="color: rgb(16, 174, 202)">[Under Negotiation]</span>.</li>
+<li><strong>FastCab Services</strong> - EV cherging partnership <span style="color:rgb(10, 104, 10)">[Signed]</span>.</li>
+</ul>
+<br>
+<p>⚠<span style="color: red;"> Aproval Delay: BMW contract stuck in Legal Review for 5 days.</span> </p>
+</div>
+<div class="solutions">
+<h4>🛠 B2B Solutions</h4>
+<ul>
+<li>Bulk fuel delivery with GPS-tracked logistics</li>
+<li>Custom lubricant formulation for heavy industry</li>
+<li>Deployment of EV charging stations for corporate fleets</li>
+</ul>
+</div>
+</div>
+</div>
+</main>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script src="script.js"></script>
+<!-- Chatbot Floating Icon -->
+<div class="chatbot-icon" title="Chat with us!">
+
+  💬
+</div>
+</body>
+</html>
